@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JavaScript | CET138 ePortfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet"/>
+</head>
+<body>
+  <section class="topic-page">
+    <div class="page-nav">
+      <a href="index.html" class="btn-home">← Home</a>
+      <div class="page-jumper">
+        <a href="fullstack.html">Full Stack</a>
+        <a href="html.html">HTML</a>
+        <a href="css.html">CSS</a>
+        <a href="bootstrap.html">Bootstrap</a>
+      </div>
+      <a href="index.html" class="btn-next">← Back to Home</a>
+    </div>
+    <div class="topic-content">
+      <div class="topic-hero js-hero">
+        <span class="topic-label">05</span>
+        <h1>JavaScript</h1>
+        <p class="topic-intro">The language of interactivity — bringing web pages to life.</p>
+      </div>
+      <div class="content-section">
+        <h2>What is JavaScript?</h2>
+        <p>JavaScript (JS) is a lightweight, interpreted programming language that runs in the browser. It lets you dynamically update content, respond to user events, validate forms, fetch data from servers, and build complex applications — all without page reloads.</p>
+      </div>
+      <div class="content-section">
+        <h2>Core Concepts</h2>
+        <div class="concept-grid">
+          <div class="concept-card">
+            <h4>Variables &amp; Types</h4>
+            <p><code>let</code> and <code>const</code> declare variables. JS is dynamically typed — values can be strings, numbers, booleans, arrays, objects, or functions.</p>
+          </div>
+          <div class="concept-card">
+            <h4>Functions</h4>
+            <p>Functions are reusable blocks of code. JS supports traditional <code>function</code> declarations, <code>const fn = () =&gt; {}</code> arrow functions, and higher-order functions.</p>
+          </div>
+          <div class="concept-card">
+            <h4>DOM Manipulation</h4>
+            <p>Use <code>document.getElementById()</code>, <code>querySelector()</code>, <code>.innerHTML</code>, and <code>.style</code> to read and change any element on the page.</p>
+          </div>
+          <div class="concept-card">
+            <h4>Events</h4>
+            <p><code>addEventListener()</code> listens for user actions: clicks, key presses, form submissions, mouse movements. The callback function runs when the event fires.</p>
+          </div>
+        </div>
+      </div>
+      <div class="content-section">
+        <h2>Live Demo — DOM Manipulation Counter</h2>
+        <p>JavaScript reads button clicks via <code>addEventListener</code> and updates the DOM by modifying <code>innerText</code> on the counter display.</p>
+        <div class="counter-demo">
+          <button class="counter-btn" id="decBtn"></button>
+          <div class="counter-display" id="counterDisplay">0</div>
+          <button class="counter-btn" id="incBtn">+</button>
+        </div>
+        <button class="demo-btn" id="resetBtn" style="margin-top:1rem">Reset</button>
+      </div>
+      <div class="content-section">
+        <h2>Live Demo — To-Do List</h2>
+        <p>Demonstrates arrays, object manipulation, event listeners, dynamic DOM creation with <code>createElement</code>, and string handling.</p>
+        <div class="todo-app">
+          <div class="todo-input-row">
+            <input type="text" id="todoInput" placeholder="Add a task..." />
+            <button id="todoAdd" class="demo-btn">Add</button>
+          </div>
+          <ul id="todoList"></ul>
+          <p id="todoCount" class="todo-count">0 tasks</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="page-bottom-nav">
+      <a href="index.html" class="btn-home">← Home</a>
+    </div>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
